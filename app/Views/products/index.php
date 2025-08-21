@@ -61,7 +61,7 @@
                 <button class="btn btn-dark" type="submit">Cari</button>
             </form>
             <div>
-                <a href="#" class="btn btn-outline-dark me-2">Login</a>
+                <a href="<?= base_url('login') ?>" class="btn btn-outline-dark me-2">Login</a>
                 <a href="#" class="btn btn-dark">Keranjang</a>
             </div>
         </div>
@@ -91,7 +91,7 @@
     <!-- Footer -->
     <footer class="text-center">
         <div class="container">
-            <p class="mb-1">&copy; <?= date('Y') ?> TokoElectro - All Rights Reserved.</p>
+            <p class="mb-1">&copy; <?= date('Y') ?> Hafidz Nugraha - All Rights Reserved.</p>
             <p class="mb-0">
                 <a href="#">Tentang Kami</a> | 
                 <a href="#">Kontak</a> | 
